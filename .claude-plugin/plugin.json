@@ -1,0 +1,7 @@
+{
+  "name": "night-shift",
+  "description": "Discover and complete worthwhile tasks during unattended agent sessions, with bounded authority and a morning report.",
+  "version": "0.1.0",
+  "author": { "name": "Weston Rosch", "url": "https://westonrosch.com/" },
+  "skills": ["."]
+}

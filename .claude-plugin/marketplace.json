@@ -1,0 +1,8 @@
+{
+  "name": "westonrosch-night-shift",
+  "owner": { "name": "Weston Rosch" },
+  "description": "Night Shift agent skill experiment.",
+  "plugins": [
+    { "name": "night-shift", "source": { "source": "github", "repo": "InterstellarNerd8760/night-shift" }, "description": "Proactive, bounded unattended agent work." }
+  ]
+}
